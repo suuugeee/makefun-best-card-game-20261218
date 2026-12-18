@@ -1,0 +1,9 @@
+cli/
+harness/
+starter/
+kit.json
+RULES.txt
+competition.yaml
+out/
+*.tar.gz
+.DS_Store
